@@ -1,0 +1,7 @@
+LOCAL SIMILARITY SCAN (vs. your corpus only — NOT a Turnitin score)
+8-gram overlap with corpus: 0.0%
+Flagged verbatim spans: 0
+
+
+Before submission you MUST still run iThenticate/Turnitin via your
+institution. This scan only covers the PDFs you supplied.
