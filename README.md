@@ -1,5 +1,7 @@
 # Local Research-Manuscript Agent Pipeline
 
+![License](https://img.shields.io/github/license/SaiSankeerth-dev/AI_Research_Agents) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Offline](https://img.shields.io/badge/runs-100%25%20offline-brightgreen)
+
 A multi-agent system that runs **entirely on your machine**: no API keys, no
 cloud, no subscription. Agents formulate a research question from your corpus,
 draft an examiner-robust gap statement, write related work, draft and
